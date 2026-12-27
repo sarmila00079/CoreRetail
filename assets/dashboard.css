@@ -1,0 +1,70 @@
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    position: relative;
+}
+
+.stat-accent {
+    border-top: 2.5px solid var(--gold);
+}
+
+.stat-label {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.45px;
+}
+
+.stat-val {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 6px;
+    color: var(--navy);
+}
+
+.stat-sub {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.dash-main-grid {
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.chart-box {
+    height: 250px;
+    position: relative;
+}
+
+.top-prod-row {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.top-prod-row:last-child {
+    border-bottom: none;
+}
+
+.top-prod-name {
+    font-weight: 600;
+    font-size: 12.5px;
+    color: var(--navy);
+}
+
+.top-prod-sku {
+    font-size: 11px;
+    color: var(--muted);
+}
